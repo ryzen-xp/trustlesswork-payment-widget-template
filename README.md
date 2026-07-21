@@ -101,6 +101,10 @@ pnpm dev
 
 Open [http://localhost:3000](http://localhost:3000). The page hot-reloads as you edit files under `src/`.
 
+### Path aliases
+
+TypeScript maps `@/*` to `src/*` (see `tsconfig.json`). Import shared contracts and feature code with stable paths—for example `@/types/payment-widget`, `@/types/escrow`, and `@/features/demo/views/ProductDemoView`. Keep `src/app/` routes thin: compose views from `src/features/` and pass route params only.
+
 Other scripts:
 
 | Command | Description |
